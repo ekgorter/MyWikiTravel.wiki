@@ -1,0 +1,51 @@
+Programmeer Project Logboek
+
+Dag 1 - Maandag 1 juni:
+
+- Readme.md / Proposal geschreven.
+- Aantal ideeën voor uiterlijk app geschetst.
+
+Dag 2 - Dinsdag 2 juni:
+
+- Op internet gezocht naar manieren om Wikitravel API (Wikimedia) te gebruiken in app.
+- Begonnen met volgen van een tutorial waarin een iTunes API met een table view wordt gebruikt.
+- Schetsen voor proposal gemaakt en aan proposal toegevoegd.
+- Nieuw XCode project aangemaakt en op Github gezet.
+
+Dag 3 - Woensdag 3 juni:
+
+- Verder gegaan met API tutorial.
+- Begonnen met maken van eerste versie UI van eigen app (prototype).
+- Kan naam van nieuwe guide invoeren (pop-up) en drukken op guide opent nieuwe view.
+- Uitgezocht welke API invoer nodig is om door artikelen WikiTravel te zoeken.
+
+Dag 4 - Donderdag 4 juni
+
+- App geeft nu titels van WikiTravel artikelen weer in table gebaseerd op zoekterm (hardcoded).
+- Nieuwe naam aan project gegeven: MyWikiTravel.
+- Door omzetting naam moest nieuw project worden aangemaakt en code worden overgezet.
+- Aparte class gemaakt voor alle methods die werken met MediaWiki API.
+- Begonnen met Design.md / Technical Design Document .
+
+Dag 5 - Vrijdag 5 juni
+
+- Design.md / Technical Design Document afgemaakt.
+- Eerste presentatie (Design Doc doornemen).
+- Swift file gemaakt met struct Article, nu bestaat een Article alleen nog uit een titel.
+- Method om array met Articles te maken uit json data in Article.swift gezet.
+
+Dag 6 - Maandag 8 juni
+
+- Searchbar toegevoegd aan zoekscherm, zoekterm kan nu in de app zelf worden ingevoerd.
+- Nieuwe view toegevoegd met een textview om artikelen weer te geven.
+- Op zoekresultaat drukken geeft nu de (onbewerkte) inhoud van dat artikel weer in de textview van ArticleViewController.
+
+Dag 7 - Dinsdag 9 juni
+
+- Commentaar toegevoegd, verder weinig gedaan wegens werk
+
+Dag 8 - Woensdag 10 juni
+
+- Nieuwe Guide.swift file gemaakt met struct guide.
+- Gezocht naar manieren om data op te slaan in NSUserdefaults, is niet mogelijk voor structs.
+- Deleten door swipen van table cells toegevoegd
