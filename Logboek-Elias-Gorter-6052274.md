@@ -49,3 +49,13 @@ Dag 8 - Woensdag 10 juni
 - Nieuwe Guide.swift file gemaakt met struct guide.
 - Gezocht naar manieren om data op te slaan in NSUserdefaults, is niet mogelijk voor structs.
 - Deleten door swipen van table cells toegevoegd
+
+Dag 9 - Donderdag 11 juni
+
+- Core Data tutorials gevolgd en bijbehorende apps gemaakt.
+- Eerste Core Data model gemaakt met "Guide" entity, slaat guides correct op in core data.
+
+Dag 10 - Vrijdag 12 juni
+
+- Core Data entity "Article" gemaakt, met relation met Guide entity.
+- Save knop toegevoegd aan articleViewController, app slaat nu artikelen op bij bijbehorende guide.
