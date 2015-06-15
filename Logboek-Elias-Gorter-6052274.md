@@ -59,3 +59,10 @@ Dag 10 - Vrijdag 12 juni
 
 - Core Data entity "Article" gemaakt, met relation met Guide entity.
 - Save knop toegevoegd aan articleViewController, app slaat nu artikelen op bij bijbehorende guide.
+
+Dag 11 - Maandag 15 juni
+
+- Fout verbeterd bij zoeken met meerdere zoektermen (spaties vervangen door %20 zoals moet bij api).
+- Opgeslagen artikelen worden weergegeven in de tableview van de geselecteerde guide.
+- Artikelen kunnen worden verwijderd, verwijderen van hele guide verwijdert ook alle artikelen in deze guide.
+- Tekst van opgeslagen artikelen kan worden weergegeven in textview.
