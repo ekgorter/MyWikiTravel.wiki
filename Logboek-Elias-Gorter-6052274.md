@@ -66,3 +66,13 @@ Dag 11 - Maandag 15 juni
 - Opgeslagen artikelen worden weergegeven in de tableview van de geselecteerde guide.
 - Artikelen kunnen worden verwijderd, verwijderen van hele guide verwijdert ook alle artikelen in deze guide.
 - Tekst van opgeslagen artikelen kan worden weergegeven in textview.
+
+Dag 12 - Dinsdag 16 juni
+
+- Tutorials gevolgd en ingelezen over manieren waarop je tableviews er aantrekkelijker uit kunt laten zien.
+
+Dag 13 - Woensdag 17 juni
+
+- Methods om thumbnails van afbeeldingen van Wikitravel.org te halen toegevoegd aan MediaWikiAPI.swift.
+- Nieuwe struct "Searchresult" toegevoegd, om alle data voor zoekresultaten cells te bevatten.
+- Verschillende manieren geprobeerd om afbeeldingen thumbnails aan Searchresult toe te voegen, zonder succes.
