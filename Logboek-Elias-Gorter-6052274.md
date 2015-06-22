@@ -76,3 +76,19 @@ Dag 13 - Woensdag 17 juni
 - Methods om thumbnails van afbeeldingen van Wikitravel.org te halen toegevoegd aan MediaWikiAPI.swift.
 - Nieuwe struct "Searchresult" toegevoegd, om alle data voor zoekresultaten cells te bevatten.
 - Verschillende manieren geprobeerd om afbeeldingen thumbnails aan Searchresult toe te voegen, zonder succes.
+
+Dag 14 - Donderdag 18 juni
+
+- Hele dag geprobeerd om afbeeldingen van wikitravel als thumbnails weer te geven bij zoekresultaten, niet gelukt.
+- Begonnen met "mooi maken" van user interface
+
+Dag 15 - Vrijdag 19 juni
+
+- Presentatie van beta
+- Verder gegaan met mooier maken van UI
+
+Dag 16 - Maandag 22 juni
+
+- Interface voor guides overzicht af, met custom cells
+- Niet meer mogelijk om meerdere guides met precies dezelfde naam te maken (voorkomt bug)
+- Verbeterde zoekfunctie (laat meer resultaten zien)
