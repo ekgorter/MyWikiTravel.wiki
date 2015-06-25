@@ -92,3 +92,20 @@ Dag 16 - Maandag 22 juni
 - Interface voor guides overzicht af, met custom cells
 - Niet meer mogelijk om meerdere guides met precies dezelfde naam te maken (voorkomt bug)
 - Verbeterde zoekfunctie (laat meer resultaten zien)
+
+Dag 17 Dinsdag 23 juni
+
+- Werk
+
+Dag 18 Woensdag 24 juni
+
+- Afbeeldingen ophalen van wikitravel.org en weergeven in imageview boven artikelen.
+- Platte tekst van wikitravel.org wordt bewerkt zodat de headers groter zijn dan de rest van de tekst en onnodige elementen worden uit de tekst verwijderd.
+
+Dag 19 Donderdag 25 juni
+
+- Oude zoekfunctie teruggezet omdat meerdere zoektermen niet meer werden geaccepteerd.
+- Afbeeldingen bij artikelen worden nu ook bij het artikel opgeslagen voor offline gebruik.
+- README.md en LICENSE.md aangepast en gemaakt. 
+- Begonnen aan Report.md.
+- Opschonen code.
